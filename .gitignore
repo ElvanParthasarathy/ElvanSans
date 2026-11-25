@@ -13,3 +13,7 @@ fonts_fork/
 
 # Ignore temporary test TTF files in the source directory
 source/*.ttf
+
+# Build work folder and an earlier trial build
+temp_fonts/
+fonts/navil_match/
