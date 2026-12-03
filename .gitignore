@@ -17,3 +17,8 @@ source/*.ttf
 # Build work folder and an earlier trial build
 temp_fonts/
 fonts/navil_match/
+
+# Private Windows system Nirmala binaries/installers (tracked in private ElvanWindowsFontPack repo)
+Elvan_Nirmala.ttc
+Elvan_Nirmala_v2.ttc
+Install_Elvan_Nirmala.bat
